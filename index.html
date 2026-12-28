@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control de variables del invernadero</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <nav class="navegacion">
+            <a href="#inicio" class="logo">Verde<span>Vivo</span></a>
+            <div class="enlaces">
+                <a href="#proyecto">El proyecto</a>
+                <a href="#funcionamiento">Funcionamiento</a>
+                <a href="#aplicacion">Aplicación</a>
+                <a href="#conclusiones">Conclusiones</a>
+            </div>
+        </nav>
+
+        <section class="portada" id="inicio">
+            <p class="etiqueta">PROYECTO ACADÉMICO</p>
+            <h1>Control de variables del invernadero</h1>
+            <p class="texto-portada">
+                Un programa de software que nos permite conocer la temperatura, humedad
+                y el pH de un invernadero real generando un reporte que nos ayuda a interpretar
+                los datos del invernadero. Con dos idiomas  y la opción de escuchar el reporte en voz alta.
+            </p>
+            <a href="#aplicacion" class="boton-principal">
+                Probar la aplicación
+            </a>
+        </section>
+    </header>
+
+    <main class="contenido">
+
+        <section class="seccion" id="proyecto">
+            <p class="etiqueta">01 </p>
+            <h2>¿De qué se trata?</h2>
+
+            <p>
+                En este proyecto trabajamos con un software que permite
+                consultar algunas variables importantes para el cuidado
+                de las plantas en un invernadero. La idea principal es ingresar los
+                valores, revisar cómo se clasifican y obtener un reporte
+                fácil de entender.
+            </p>
+
+            <p>
+                Tomamos como base un código que ya tenía funciones para manejar
+                la temperatura y la humedad. A partir de ese código,
+                se realizaron mejoras para incluir el pH y permitir que el
+                reporte se genere en español o en inglés.
+            </p>
+
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <span class="icono">🌡️</span>
+                    <h3>Temperatura</h3>
+                    <p>Permite revisar el valor registrado en grados Celsius.</p>
+                </article>
+
+                <article class="tarjeta">
+                    <span class="icono">💧</span>
+                    <h3>Humedad</h3>
+                    <p>Permite consultar el porcentaje de humedad ingresado.</p>
+                </article>
+
+                <article class="tarjeta">
+                    <span class="icono">🌱</span>
+                    <h3>pH</h3>
+                    <p>Incluye una variable relacionada con la acidez o alcalinidad.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion seccion-suave" id="objetivos">
+            <p class="etiqueta">02</p>
+            <h2>Objetivo del proyecto</h2>
+
+            <p>
+                El objetivo es mejorar el software existente para que
+                pueda trabajar con tres variables: temperatura, humedad
+                y pH. También se busca que el usuario pueda consultar un
+                reporte escrito en dos idiomas y escucharlo mediante la
+                función de voz del navegador.
+            </p>
+
+            <h3>¿Qué cambios se plantearon?</h3>
+            <ul class="lista">
+                <li>Agregar un campo para ingresar el valor del pH.</li>
+                <li>Organizar la clasificación de la temperatura y la humedad.</li>
+                <li>Incluir la clasificación del pH.</li>
+                <li>Generar reportes en español e inglés.</li>
+                <li>Permitir que el reporte se escuche en voz alta.</li>
+                <li>Validar los datos antes de generar el reporte.</li>
+            </ul>
+        </section>
+
+        <section class="seccion" id="funcionamiento">
+            <p class="etiqueta">03</p>
+            <h2>¿Cómo funciona la aplicación?</h2>
+
+            <p>
+                La aplicación está construida con tres tecnologías que
+                cumplen funciones diferentes. Cada una aporta una parte
+                del funcionamiento de la página.
+            </p>
+
+            <div class="bloque-tecnologia">
+                <div class="letra-tecnologia">HTML</div>
+                <div>
+                    <h3>La estructura</h3>
+                    <p>
+                        Aquí se encuentran los campos para ingresar los
+                        valores, el selector de idioma, el espacio del
+                        reporte y los botones.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bloque-tecnologia">
+                <div class="letra-tecnologia">CSS</div>
+                <div>
+                    <h3>La apariencia</h3>
+                    <p>
+                        Se encarga de los colores, los espacios, los
+                        tamaños y la forma en que se organiza el contenido.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bloque-tecnologia">
+                <div class="letra-tecnologia">JS</div>
+                <div>
+                    <h3>La lógica</h3>
+                    <p>
+                        Lee los valores, revisa que estén dentro de los
+                        rangos definidos, clasifica las variables y
+                        construye el reporte.
+                    </p>
+                </div>
+            </div>
+
+            <div class="nota">
+                <strong>Un detalle importante:</strong>
+               la aplicación utiliza la Web Speech API, una función disponible en los navegadores compatibles que permite leer el reporte en voz alta. En nuestro proyecto la usamos para que el usuario pueda escuchar el resultado en español o en inglés, sin necesidad de conectarnos a un servicio externo de voz.
+            </div>
+        </section>
+
+        <section class="seccion seccion-suave" id="mejoras">
+            <p class="etiqueta">04 </p>
+            <h2>Modificaciones realizadas</h2>
+
+            <h3>Inclusión del pH</h3>
+            <p>
+                Se añadió un campo para ingresar un valor de pH entre
+                0 y 14. El programa utiliza ese dato para indicar si
+                el valor se encuentra en una categoría ácida, neutra
+                o ligeramente ácida, o alcalina, según las condiciones
+                definidas en el código.
+            </p>
+
+            <h3>Reporte en dos idiomas</h3>
+            <p>
+                Se agregó una opción para elegir español o inglés.
+                Dependiendo de la selección, el programa construye
+                el reporte en el idioma correspondiente.
+            </p>
+
+            <h3>Lectura en voz alta</h3>
+            <p>
+                El botón de lectura utiliza la función de voz del
+                navegador para reproducir el texto del reporte.
+                También se configura el idioma de la voz según la
+                opción elegida.
+            </p>
+
+            <h3>Validación de los datos</h3>
+            <p>
+                Antes de generar el reporte, el programa revisa que
+                los tres campos tengan información y que los valores
+                estén dentro de los límites establecidos. Esto ayuda
+                a evitar reportes generados con datos incompletos
+                o fuera del rango permitido por la aplicación.
+            </p>
+
+            <div class="nota">
+                Las categorías y sus límites corresponden a las
+                condiciones programadas en esta aplicación. No
+                reemplazan una evaluación técnica de las necesidades
+                de una planta específica.
+            </div>
+        </section>
+
+        <section class="seccion" id="aplicacion">
+            <p class="etiqueta">05 </p>
+            <h2>Aplicación interactiva</h2>
+
+            <p>
+                En esta sección puedes ingresar valores manualmente o
+                cargar datos de ejemplo. Después, genera el reporte
+                para revisar cómo interpreta la aplicación la información.
+            </p>
+
+            <div class="aplicacion">
+                <div class="cabecera-aplicacion">
+                    <span class="icono-grande">🌿</span>
+                    <div>
+                        <h3>Panel de variables</h3>
+                        <p>Ingresa los datos que quieres consultar.</p>
+                    </div>
+                </div>
+
+                <label for="idioma">Idioma del reporte</label>
+                <select id="idioma">
+                    <option value="es">Español</option>
+                    <option value="en">English</option>
+                </select>
+
+                <div class="rejilla-campos">
+                    <div>
+                        <label for="temp">Temperatura (°C)</label>
+                        <input type="number" id="temp"
+                               min="-10" max="60" step="0.1"
+                               placeholder="Ej. 24">
+                    </div>
+
+                    <div>
+                        <label for="hume">Humedad (%)</label>
+                        <input type="number" id="hume"
+                               min="0" max="100" step="0.1"
+                               placeholder="Ej. 65">
+                    </div>
+
+                    <div class="campo-completo">
+                        <label for="ph">pH (0 a 14)</label>
+                        <input type="number" id="ph"
+                               min="0" max="14" step="0.1"
+                               placeholder="Ej. 5.4">
+                    </div>
+                </div>
+
+                <div class="botones">
+                    <button type="button" id="datos" class="boton-secundario">
+                        Cargar datos de ejemplo
+                    </button>
+                    <button type="button" id="generar" class="boton-verde">
+                        Generar reporte
+                    </button>
+                </div>
+
+                <label for="texto">Reporte generado</label>
+                <textarea id="texto" rows="5" readonly
+                          placeholder="Aquí aparecerá el reporte cuando lo generes."></textarea>
+
+                <button type="button" id="hablar" class="boton-voz">
+                    🔊 Escuchar reporte
+                </button>
+
+                <p id="mensaje" role="status" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <section class="seccion seccion-suave" id="pruebas">
+            <p class="etiqueta">06 </p>
+            <h2>¿Cómo se puede probar?</h2>
+
+            <p>
+                Para comprobar el funcionamiento, se pueden ingresar
+                diferentes valores y generar varios reportes. Por ejemplo,
+                se puede cambiar la temperatura, probar distintos
+                porcentajes de humedad y modificar el pH.
+            </p>
+
+            <ol class="lista numerada">
+                <li>Ingresa un valor en cada uno de los tres campos.</li>
+                <li>Selecciona el idioma que quieres utilizar.</li>
+                <li>Presiona «Generar reporte».</li>
+                <li>Revisa el texto que aparece en el cuadro de reporte.</li>
+                <li>Presiona «Escuchar reporte» para probar la lectura por voz.</li>
+                <li>Repite el proceso con otros valores para comparar los resultados.</li>
+            </ol>
+
+            <p>
+                Estos pasos describen cómo realizar las pruebas. Los
+                resultados concretos deben registrarse después de ejecutar
+                la aplicación y comprobar su comportamiento.
+            </p>
+        </section>
+
+        <section class="seccion" id="conclusiones">
+            <p class="etiqueta">07 </p>
+            <h2>Conclusiones</h2>
+
+            <p>
+                Con esta entrega logramos ajustar el software del invernadero para que mida el pH, genere reportes en español e inglés y cuente con lectura por voz. También le sumamos controles para asegurar que la información no entre incompleta ni con valores extraños.
+            </p>
+
+            <p>
+                Por el momento, el software permite revisar temperatura, humedad y pH sin complicaciones. A futuro, la idea es conectarle sensores reales y guardar el historial para hacerle un seguimiento más completo al invernadero.
+            </p>
+
+        </section>
+
+        <section class="seccion referencias" id="referencias">
+            <p class="etiqueta">08 </p>
+            <h2>Referencias</h2>
+            <p>
+                CENTRUM PUCP. (2017). IBM Perú y su Transformación Digital en la Era Cognitiva – XII Semana Internacional. [Video]. Youtube.  
+
+DW Español. (2021). La ciudad que lo sabe todo sobre ti | Big Data: ciudades del futuro. [Video]. Youtube. 
+OpenAI. (2026). ChatGPT [Modelo de lenguaje de inteligencia artificial]. https://chatgpt.com/
+            </p>
+            <p class="texto-pequeno">
+                Gracias.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <p>Control de variables del invernadero</p>
+        <p>Proyecto académico · Aprendiendo y mejorando paso a paso</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
